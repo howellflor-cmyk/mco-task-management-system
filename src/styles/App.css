@@ -1,10 +1,21 @@
-/* App.css - styles for the main App component */
+/* App.css - layout styles for the dashboard */
 
-.app {
-  text-align: center;
-  padding: 40px 20px;
+/* The whole dashboard: sidebar and main content side by side */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
 }
 
-.app h1 {
-  color: #2563eb;
+/* The left sidebar: fixed width, dark blue background */
+.sidebar {
+  width: 220px;
+  background-color: #1e3a8a;
+  color: white;
+  padding: 20px;
+}
+
+/* The right side: takes all the remaining space */
+.main-content {
+  flex: 1;
+  padding: 24px;
 }
