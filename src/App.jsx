@@ -1,10 +1,11 @@
 // App.jsx
-// The main component. It now also shows the summary cards.
+// The main component. It now also shows the task list.
 
 import "./styles/App.css";
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
 import SummaryCards from "./components/SummaryCards";
+import TaskList from "./components/TaskList";
 
 function App() {
   return (
@@ -12,11 +13,11 @@ function App() {
       {/* Left side: the sidebar component */}
       <Sidebar />
 
-      {/* Right side: the header, summary cards, and tasks */}
+      {/* Right side: the header, summary cards, and task list */}
       <main className="main-content">
         <Header />
         <SummaryCards />
-        <p>Task content will go here.</p>
+        <TaskList />
       </main>
     </div>
   );

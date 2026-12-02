@@ -1,12 +1,15 @@
-/* index.css - global styles that apply to the whole page */
-
-* {
-  box-sizing: border-box;
+/* The white box that holds the task list */
+.task-list {
+  background-color: white;
+  padding: 20px 24px;
+  border-radius: 8px;
 }
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f3f4f6;
+.task-list-title {
+  margin-top: 0;
   color: #1f2937;
+}
+
+.task-list-empty {
+  color: #6b7280;
 }
