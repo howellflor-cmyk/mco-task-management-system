@@ -1,14 +1,14 @@
 // TaskForm.jsx
-// The form now remembers what the user types.
+// When the form is submitted, it now calls addTask (received as a prop).
 
 import { useState } from "react";
 
-function TaskForm() {
-  // title = the text currently in the box. It starts empty.
+function TaskForm({ onAddTask }) {
   const [title, setTitle] = useState("");
 
   function handleSubmit(event) {
     event.preventDefault();
+    onAddTask(title);
   }
 
   return (
