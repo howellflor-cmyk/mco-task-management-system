@@ -29,6 +29,7 @@ function TaskForm({ onAddTask }) {
           type="text"
           className="task-input"
           placeholder="Type a task title..."
+          maxLength={60}
           value={title}
           onChange={(event) => {
             setTitle(event.target.value);
