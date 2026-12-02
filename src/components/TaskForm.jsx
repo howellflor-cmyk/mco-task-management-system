@@ -9,6 +9,7 @@ function TaskForm({ onAddTask }) {
   function handleSubmit(event) {
     event.preventDefault();
     onAddTask(title);
+    setTitle(""); // empty the text box
   }
 
   return (
