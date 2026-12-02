@@ -47,3 +47,10 @@
   outline: 2px solid #2563eb;
   border-color: transparent;
 }
+
+/* The red error message under the form */
+.task-form-error {
+  margin: 10px 0 0 0;
+  color: #dc2626;
+  font-size: 14px;
+}
