@@ -1,35 +1,33 @@
-/* The row that holds the three summary cards */
-.summary-cards {
-  display: flex;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-/* One summary card */
-.card {
-  flex: 1;
-  background-color: white;
-  padding: 20px;
-  border-radius: 8px;
-  border-left: 6px solid #2563eb;
-}
-
-/* A different color on the left edge for each card */
-.card-completed {
-  border-left-color: #16a34a;
-}
-
-.card-pending {
-  border-left-color: #f59e0b;
-}
-
-.card-label {
+/* The list of tasks */
+.task-items {
+  list-style: none;
+  padding: 0;
   margin: 0;
-  color: #6b7280;
 }
 
-.card-number {
-  margin: 8px 0 0 0;
-  font-size: 32px;
-  font-weight: bold;
+/* One task row */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* The small status label */
+.task-status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.task-status.pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.task-status.completed {
+  background-color: #dcfce7;
+  color: #15803d;
 }

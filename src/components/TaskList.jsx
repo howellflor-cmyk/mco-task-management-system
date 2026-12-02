@@ -1,12 +1,23 @@
 // TaskList.jsx
 // This component shows the list of tasks.
-// For now it only shows a title and an empty message.
+// It receives the tasks as props and shows one TaskItem for each.
 
-function TaskList() {
+import TaskItem from "./TaskItem";
+
+function TaskList({ tasks }) {
   return (
     <section className="task-list">
       <h2 className="task-list-title">My Tasks</h2>
-      <p className="task-list-empty">No tasks yet.</p>
+
+      {tasks.length === 0 ? (
+        <p className="task-list-empty">No tasks yet.</p>
+      ) : (
+        <ul className="task-items">
+          {tasks.map((task) => (
+            <TaskItem key={task.id} task={task} />
+          ))}
+        </ul>
+      )}
     </section>
   );
 }

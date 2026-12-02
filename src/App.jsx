@@ -1,23 +1,22 @@
 // App.jsx
-// The main component. It now also shows the task list.
+// The main component. It now sends the sample tasks to the task list.
 
 import "./styles/App.css";
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
 import SummaryCards from "./components/SummaryCards";
 import TaskList from "./components/TaskList";
+import { sampleTasks } from "./data/sampleTasks";
 
 function App() {
   return (
     <div className="dashboard">
-      {/* Left side: the sidebar component */}
       <Sidebar />
 
-      {/* Right side: the header, summary cards, and task list */}
       <main className="main-content">
         <Header />
         <SummaryCards />
-        <TaskList />
+        <TaskList tasks={sampleTasks} />
       </main>
     </div>
   );
