@@ -14,6 +14,39 @@
   padding: 20px;
 }
 
+/* The title at the top of the sidebar */
+.sidebar-title {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 22px;
+}
+
+/* The menu list: remove bullets and default spacing */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each menu item */
+.sidebar-item {
+  padding: 12px 14px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Highlight when hovering with the mouse */
+.sidebar-item:hover {
+  background-color: #2563eb;
+}
+
+/* The currently selected menu item */
+.sidebar-item.active {
+  background-color: #2563eb;
+  font-weight: bold;
+}
+
 /* The right side: takes all the remaining space */
 .main-content {
   flex: 1;
