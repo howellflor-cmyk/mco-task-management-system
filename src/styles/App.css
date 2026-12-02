@@ -1,26 +1,35 @@
-/* The header at the top of the main area */
-.header {
+/* The row that holds the three summary cards */
+.summary-cards {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: white;
-  padding: 20px 24px;
-  border-radius: 8px;
+  gap: 16px;
   margin-bottom: 24px;
 }
 
-.header-title {
-  margin: 0;
-  color: #2563eb;
-  font-size: 26px;
+/* One summary card */
+.card {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 6px solid #2563eb;
 }
 
-.header-subtitle {
-  margin: 4px 0 0 0;
+/* A different color on the left edge for each card */
+.card-completed {
+  border-left-color: #16a34a;
+}
+
+.card-pending {
+  border-left-color: #f59e0b;
+}
+
+.card-label {
+  margin: 0;
   color: #6b7280;
 }
 
-.header-date {
-  margin: 0;
-  color: #6b7280;
+.card-number {
+  margin: 8px 0 0 0;
+  font-size: 32px;
+  font-weight: bold;
 }
