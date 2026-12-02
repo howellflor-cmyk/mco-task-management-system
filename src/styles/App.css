@@ -25,3 +25,25 @@
   border-radius: 6px;
   font-size: 16px;
 }
+
+/* The blue "Add Task" button */
+.add-button {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Darker blue when the mouse is over the button */
+.add-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* A blue outline when the text box is selected */
+.task-input:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
