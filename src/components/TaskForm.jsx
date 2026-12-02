@@ -1,21 +1,23 @@
 // TaskForm.jsx
-// When the form is submitted, it now calls addTask (received as a prop).
+// Now shows an error message when the user tries to add an empty task.
 
 import { useState } from "react";
 
 function TaskForm({ onAddTask }) {
   const [title, setTitle] = useState("");
+  const [error, setError] = useState("");
 
   function handleSubmit(event) {
     event.preventDefault();
 
-    // If the box is empty (or only spaces), stop here
     if (title.trim() === "") {
+      setError("Please type a task title.");
       return;
     }
 
     onAddTask(title.trim());
     setTitle("");
+    setError("");
   }
 
   return (
@@ -28,12 +30,17 @@ function TaskForm({ onAddTask }) {
           className="task-input"
           placeholder="Type a task title..."
           value={title}
-          onChange={(event) => setTitle(event.target.value)}
+          onChange={(event) => {
+            setTitle(event.target.value);
+            setError("");
+          }}
         />
         <button type="submit" className="add-button">
           Add Task
         </button>
       </div>
+
+      {error && <p className="task-form-error">{error}</p>}
     </form>
   );
 }
