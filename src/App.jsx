@@ -20,7 +20,7 @@ function App() {
       title: title,
       status: "pending",
     };
-    setTasks([...tasks, newTask]);
+    setTasks([newTask, ...tasks]);
   }
 
   return (
