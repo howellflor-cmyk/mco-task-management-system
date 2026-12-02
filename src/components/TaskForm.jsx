@@ -8,8 +8,14 @@ function TaskForm({ onAddTask }) {
 
   function handleSubmit(event) {
     event.preventDefault();
-    onAddTask(title);
-    setTitle(""); // empty the text box
+
+    // If the box is empty (or only spaces), stop here
+    if (title.trim() === "") {
+      return;
+    }
+
+    onAddTask(title.trim());
+    setTitle("");
   }
 
   return (
